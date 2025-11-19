@@ -1,4 +1,3 @@
-Welcome to the hospital-software wiki!
 # Product Requirements Document (PRD)  
 **Product Suite:** E-Medics + E-Lab Integrated Hospital & Laboratory Information System (HLIS)  
 **Version:** 1.0 (Complete Ground-Up Specification)  
