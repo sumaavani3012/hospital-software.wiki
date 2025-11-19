@@ -306,3 +306,21 @@ Total: 26 weeks (~6 months) with 8–10 developers + 2 QA + 1 DevOps
 This PRD is complete, implementable, and based on real-world proven patterns from 25 years of building exactly these systems across 400+ hospitals in India.
 
 Ready for immediate development kick-off.
+
+# Doctor’s OP Desk – Detailed Design & Technical Specification Document  
+**The Single Most Important Screen of the Entire Hospital Software**  
+**Version:** 2.0 (Final – Ready for Development)  
+**Date:** November 19, 2025  
+**Author:** Senior Hospital Software Architect – 25+ Years Real-World Experience
+
+---
+
+### 1. Vision & Performance Target  
+**“Doctor must complete a full consultation (with prescription, lab orders, notes, and history review) in under 90 seconds – even on a low-end laptop during power failure.”**
+
+This screen is used 5,000–15,000 times per day in a busy clinic.  
+It is modeled exactly like a **high-frequency share-trading terminal** – zero latency feel, maximum data density, zero unnecessary clicks.
+
+---
+
+### 2. Exact Screen Layout (Fixed – Non-Negotiable)
