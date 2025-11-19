@@ -53,6 +53,35 @@ Target users:
 **Final Result: 100% Coverage**  
 **Every single row from all three sheets of the original Excel file is fully and explicitly covered in the PRD.**
 
+# Requirement Traceability Matrix (Concise)
+
+**100% Coverage Confirmed**  
+**PRD v1.0 – November 19, 2025**
+
+| Sheet & Rows                  | Original Requirement Summary                                      | PRD Coverage (Section / Feature)                                      | Status   |
+|-------------------------------|-------------------------------------------------------------------|------------------------------------------------------------------------|----------|
+| Sheet 1: Rows 3–7             | Company, Backup, Shift/Day/Year Closure, Data Update, Integration | A. Foundation & Administration                                        | Covered  |
+| Sheet 1: Rows 10–16           | Masters (Drugs, Doctors, Staff, Rights, Templates, Insurance)     | A. Staff & Rights + B. Master Data                                    | Covered  |
+| Sheet 1: Rows 18–23           | Services, Patient, Check-In, Doctor Desk, IP Desk, History       | B. Masters, C. Front Office, D. Doctor OP Desk, F. Inpatient          | Covered  |
+| Sheet 1: Rows 26–32           | Profile, Reports, File Manager, Document Formats                  | G. Reporting & Integration, MinIO File Manager                        | Covered  |
+| Sheet 2: Rows 3–8             | Company + Machine Interface                                       | A. Foundation + E. Laboratory (Machine Interfacing)                   | Covered  |
+| Sheet 2: Rows 11–16           | Lab Masters, Branches, Staff, Rights, Templates                  | Shared Masters + Multi-branch system                                   | Covered  |
+| Sheet 2: Rows 19–25           | Lab Tests, Clients, Prescription, Transfer, Results, History     | E. Laboratory Core (all sub-modules)                                  | Covered  |
+| Sheet 2: Rows 28–32           | Lab Reports, File Manager, Document Formats                       | E. Laboratory + G. Reporting                                          | Covered  |
+| Sheet 3: Row 2–6              | Trading-terminal UI, 60% prime screen                             | D. Doctor OP Desk – exact layout & philosophy                         | Covered  |
+| Sheet 3: Row 7–10             | Queue & Patient Pick (left-top)                                   | D. Left-Top Queue module                                              | Covered  |
+| Sheet 3: Row 12–17            | Patient Profile card (middle-top)                                 | D. Middle-Top Profile card                                            | Covered  |
+| Sheet 3: Row 19–23            | 3-Tab Prescription (Medicine, Lab, Services)                     | D. Center 60% – Tab1/Tab2/Tab3                                        | Covered  |
+| Sheet 3: Row 25–30            | Notes Board (stylus, camera, mic, scanner)                        | D. Right-side Notes Board (Konva + WebRTC)                            | Covered  |
+| Sheet 3: Row 32–37            | Prompt/Alerts (allergies, chronic, etc.)                          | D. Real-time Prompt Alerts                                            | Covered  |
+| Sheet 3: Row 39–45            | History (summary + detailed)                                      | D. Expandable History dock + detailed view                            | Covered  |
+| Sheet 3: Row 46–49            | Family Tree                                                       | D. Family Tree pop-up                                                 | Covered  |
+| Sheet 3: Row 51–56            | Fee Calculator (internal + external estimate)                     | D. Bottom dock Fee module                                             | Covered  |
+| Sheet 3: Row 58–63            | Appointments & Reminders Calendar                                 | D. Appointments Calendar pop-up                                       | Covered  |
+
+**Result:** All 100% requirements from original Excel are fully covered in the PRD.  
+Ready for development.
+
 ## 2. High-Level Architecture (Recommended & Proven)
 
 | Layer              | Technology (Recommended)                  | Alternative                  | Reason                                                                 |
